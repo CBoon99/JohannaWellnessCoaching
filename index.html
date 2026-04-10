@@ -344,6 +344,17 @@ nav.solid {
   color: var(--blush);
   font-weight: 200;
 }
+.hero-h1-follow {
+  display: block;
+  font-family: var(--serif);
+  font-size: clamp(1.45rem, 3.2vw, 2.35rem);
+  font-weight: 200;
+  font-style: italic;
+  color: var(--blush);
+  line-height: 1.2;
+  margin-top: 1.1rem;
+  letter-spacing: -.01em;
+}
 .hero-h1 .outline {
   -webkit-text-stroke: 1.5px var(--ink);
   color: transparent;
@@ -694,6 +705,55 @@ nav.solid {
   line-height: 1.55;
 }
 
+.for-extended {
+  grid-column: 1 / -1;
+  margin-top: 2.5rem;
+  padding-top: 3rem;
+  border-top: 1px solid var(--paper-deep);
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.for-wellness {
+  font-size: 1rem;
+  font-weight: 300;
+  line-height: 1.8;
+  color: var(--ink-mid);
+  margin-bottom: 2.5rem;
+}
+.for-callout {
+  background: var(--paper-warm);
+  border-radius: 16px;
+  padding: 1.35rem 1.5rem;
+  margin-bottom: 1.25rem;
+  border-left: 3px solid var(--blush);
+}
+.for-callout-title {
+  font-size: .92rem;
+  font-weight: 500;
+  color: var(--ink);
+  margin-bottom: .75rem;
+}
+.for-callout ul,
+.for-callout-tips ul {
+  margin: 0;
+  padding-left: 1.15rem;
+  font-size: .88rem;
+  font-weight: 300;
+  color: var(--ink-mid);
+  line-height: 1.65;
+}
+.for-callout li + li,
+.for-callout-tips li + li {
+  margin-top: .5rem;
+}
+.for-callout-tips {
+  background: var(--paper-warm);
+  border-radius: 16px;
+  padding: 1.35rem 1.5rem;
+  border-left: 3px solid var(--moss-light);
+}
+
 /* ══════════════════════════════════════
    STORY SECTION
 ══════════════════════════════════════ */
@@ -761,6 +821,15 @@ nav.solid {
   letter-spacing: .15em;
   text-transform: uppercase;
   color: var(--blush-light);
+}
+.spq-note {
+  font-size: .78rem;
+  font-weight: 300;
+  line-height: 1.6;
+  color: rgba(255,255,255,.72);
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255,255,255,.12);
 }
 
 .story-content {}
@@ -1414,9 +1483,10 @@ footer {
         Stop living<br>
         <em>someone else's</em><br>
         <span class="outline">life.</span>
+        <span class="hero-h1-follow">And start living in the present moment.</span>
       </h1>
       <p class="hero-sub">
-        You already know something needs to change. I help you get clear on what that is — and give you the courage and tools to actually do it.
+        You already know something needs to change. I help you get clear on what that is, and give you the courage and tools to actually do it.
       </p>
       <div class="hero-actions">
         <a href="#cta" class="btn-fill">
@@ -1439,7 +1509,7 @@ footer {
         <div class="fc-label">Today's intention</div>
         <div class="fc-value">
           <span class="fc-dot"></span>
-          Reconnect with you
+          reconnect with yourself
         </div>
       </div>
 
@@ -1487,7 +1557,7 @@ footer {
         <div class="s-label">Is This For You?</div>
         <h2 class="s-h2">You don't need to<br>have it <em>all figured out.</em></h2>
         <p class="s-body" style="margin-top:1rem;">
-          Most of the people I work with aren't broken — they're just carrying patterns, expectations, and habits that no longer belong to them. If any of the below feels familiar, you're in the right place.
+          Most people are either not aware or ready to make changes in their lives. You being here already means that you are conscious of wanting to change something, whether you already know what it is or just sense deep down that it is time to take steps to break free from no longer serving patterns — then you are in the right place.
         </p>
         <a href="#cta" class="btn-fill" style="margin-top:2rem; display:inline-flex;">
           Let's Talk →
@@ -1498,15 +1568,15 @@ footer {
         <div class="for-card rv d1">
           <div class="for-card-icon">🌊</div>
           <div>
-            <div class="for-card-title">You feel stuck — and you're tired of it</div>
-            <div class="for-card-body">That low hum of "something needs to change" that won't go away. You've felt it for months, maybe years. It's time to actually listen to it.</div>
+            <div class="for-card-title">You feel stuck and you're tired of it</div>
+            <div class="for-card-body">That inner voice of "something needs to change" that won't go away. You might have felt it for months, maybe years. It's time to actually listen to, and act on it.</div>
           </div>
         </div>
         <div class="for-card rv d2">
           <div class="for-card-icon">🔄</div>
           <div>
             <div class="for-card-title">You want to change but don't know where to start</div>
-            <div class="for-card-body">Big life changes can feel paralysing. I help you break the overwhelm into honest, grounded steps forward.</div>
+            <div class="for-card-body">Big life changes can feel frightening. I help you break the overwhelm into honest, grounded steps forward.</div>
           </div>
         </div>
         <div class="for-card rv d3">
@@ -1520,8 +1590,29 @@ footer {
           <div class="for-card-icon">🧭</div>
           <div>
             <div class="for-card-title">You want to leave the "expected path" behind</div>
-            <div class="for-card-body">School, job, routine, repeat. If you've outgrown the script you were handed, I help you write your own.</div>
+            <div class="for-card-body">School, job, routine, repeat. If you have outgrown the script you were handed, I help you write your own.</div>
           </div>
+        </div>
+      </div>
+
+      <div class="for-extended rv">
+        <p class="for-wellness">
+          This is a space focused around health and wellness to promote your internal wellbeing and live within alignment, without pretending, without implying either view or way of life is right or wrong — it is about finding or refinding your path, your voice, your presence and happiness.
+        </p>
+        <div class="for-callout">
+          <div class="for-callout-title">You want change but don't know where to start</div>
+          <ul>
+            <li>All change involves stepping out of your comfort zone and embracing or learning to be fine with the discomfort.</li>
+            <li>In the 3–4 week sequence of sessions, we focus on taking small steps and doing something that usually makes you feel uncomfortable every week so you can build up your confidence.</li>
+          </ul>
+        </div>
+        <div class="for-callout-tips">
+          <div class="for-callout-title">Tips on how to invite genuine connection, love yourself again, and be part of a community</div>
+          <ul>
+            <li>I break it down for you step by step.</li>
+            <li>Give you small tools &amp; tips based on my own experience.</li>
+            <li>Daily actions you can take to form small habits.</li>
+          </ul>
         </div>
       </div>
     </div>
@@ -1542,29 +1633,40 @@ footer {
         <div class="story-pull-quote">
           <div class="spq-text">"Your work does not define you. You are so much more than your job."</div>
           <div class="spq-attr">A reminder that changed everything</div>
+          <p class="spq-note">"A reminder that changed everything." Although these sessions are about so much more than your work. It is about finding alignment within yourself and following your dreams.</p>
         </div>
       </div>
 
       <div class="story-content rv d1">
         <div class="s-label">My Story</div>
-        <h2 class="s-h2">I followed the script.<br><em>Then I rewrote it.</em></h2>
+        <h2 class="s-h2">I followed the script. It almost broke me.<br><em>Then I rewrote it.</em></h2>
 
         <p class="story-body">
-          Growing up, the message was clear: school, good grades, university, stable job. That was the "good life." So I followed that path — because it was the only one I knew.
+          Growing up, the message was clear: school, good grades, university, stable job. That was the &ldquo;good life&rdquo;. So I followed that path because it was the only one I knew.
         </p>
         <p class="story-body">
-          Deep down, even as a child, I knew I wasn't built for a predictable 9–5 routine. Yet for years I pushed through it anyway, trying to prove myself, trying to fit into a version of life that never quite felt like mine.
-        </p>
-
-        <div class="story-highlight">
-          That tension built slowly — and eventually it caught up with me. Emotionally. Physically. Mentally.
-        </div>
-
-        <p class="story-body">
-          The turning point was a simple reminder from a friend. Those words — <em>"you are so much more than your job"</em> — cracked something open. Not overnight. But they planted the seed of a different question: what if I stopped trying to fit in, and started building something real?
+          Deep down, even as a child, I knew I wasn't built for a predictable 9–5 routine. Yet for years I pushed through it anyway, trying to prove myself, trying to fit into a version of life that never quite felt like mine. That is besides already having lived a life that most might only dare to dream of — living in the South of France, studying abroad in three different countries, moving to places like London, travelling to places around the world, and going to places that I once could have only dreamed of.
         </p>
         <p class="story-body">
-          Today I live that every day. And it's why I guide others through it — not from a textbook, but from having genuinely walked the path from stuck to free.
+          What was more dreading was my inner child that always had to prove itself, never felt good enough. On one side this allowed me to have a successful career, going from &ldquo;just&rdquo; running social and paid media campaigns to managing a team of 18 within less than two years later. What I didn't learn or know at the time was to set boundaries. Real boundaries.
+        </p>
+        <p class="story-body">
+          So there it came, the burnout. It didn't come overnight but was a slow build-up. First losing weight, being unhappy and irritated in other areas of life like my relationship at the time and letting it out in the wrong way. I then thought changing jobs, and breaking through from a toxic relationship (which was actually for the best and has shown me that sometimes we need to turn within to know when it is time to change), was the solution. What I didn't see coming, as my focus at the time was too oriented towards material success, was that I went into another, much more toxic work environment. The non-stop 60-hour weeks that I thought were quietly going to break me were finally over, yet I ended up finding myself in a toxic workplace where the impact on my health was even harder to recognise. At the same time I also fell in love with someone who did not reciprocate the same, leaving me frustrated and with lower self-esteem. The work pattern was harder to recognise and more difficult to accept — it went from my first migraine that left me knocked out for days, to feeling paralysed at work: being frozen in front of tasks, not knowing where to start, to falling ill over and over again, and ending up with daily headaches, first over weeks, then over months. I got to the point where I thought I might have a tumor. There was no other way I could explain my ongoing health condition that was impacting my daily life.
+        </p>
+        <p class="story-body">
+          It was only when my GP at the time wanted to prescribe me a daily medication for the next six months (!) that finally my alarm bells were ringing. I also made the promise to myself that I had to change something if I felt so stressed again that it was impacting my health. So when I finally took some days off with the aim to just relax, and instead fell ill again, after an episode of randomly breaking out into tears on a daily basis, each time unexpected and at unpredictable times throughout the day, I reminded myself of my own promise and knew I had to STOP. There was no plan B yet, just me recognising and finally admitting that this wasn't normal.
+        </p>
+        <p class="story-body">
+          So if I didn't want to end up completely burned out, I knew I had to change something NOW. A close-to panic attack, daily untreatable headaches, a defeated immune system, the constant inner feeling of fear and feeling unsettled — it was time to change.
+        </p>
+        <p class="story-body">
+          I still had to learn; I had to rewire my brain. But most importantly I left what was no longer serving me. You might think &ldquo;I cannot do this&rdquo; because of financial commitments. Of course, sometimes it is easier said than done for many reasons. So that is where I come in. At times, it is about making small changes, step by step. At other times you might be ready or able to make BIG changes imminently and need the final push.
+        </p>
+        <p class="story-body">
+          I have crossed both avenues multiple times, went through self-healing, denied over and over again that I wasn't happy deep down, even though I recognised that I wanted to change something.
+        </p>
+        <p class="story-body">
+          What that something was was the more challenging part. And this is where a burning desire — of wanting to go backpacking, wanting to explore yet another country, continent, wanting to break free from the system and known cycles — comes in.
         </p>
 
         <a href="#sessions" class="btn-fill" style="margin-top:1.75rem; display:inline-flex;">
